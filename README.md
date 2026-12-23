@@ -1,2 +1,2 @@
-# tiny generative pre-trained transformer
+# Tiny generative pre-trained transformer
 Building a GPT following Andrej Karpathy's youtube video.
